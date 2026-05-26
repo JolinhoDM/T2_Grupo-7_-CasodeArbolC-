@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "T2_ESTRUCTURA DE DATOS", "T2_ESTRUCTURA DE DATOS\T2_ESTRUCTURA DE DATOS.csproj", "{96D2C85C-AE0F-45A1-B007-0C5AF8760C70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{96D2C85C-AE0F-45A1-B007-0C5AF8760C70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96D2C85C-AE0F-45A1-B007-0C5AF8760C70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96D2C85C-AE0F-45A1-B007-0C5AF8760C70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96D2C85C-AE0F-45A1-B007-0C5AF8760C70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {50D19FF3-F0A3-40C9-840C-5C76943003E6}
+	EndGlobalSection
+EndGlobal
